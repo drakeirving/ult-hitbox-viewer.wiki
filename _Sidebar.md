@@ -1,7 +1,7 @@
 ### Reference
 
-- [Moveset]()
+- [Moveset](Moveset)
 
 ### Workflow
 
-- [Creating Moveset Data]()
+- [Creating Moveset Data](Creating-Moveset-Data)
