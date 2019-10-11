@@ -83,7 +83,7 @@ After this you can then access the resulting `Moveset` object as the variable `m
 
 Once the moveset is returned, warnings may have been fired for certain moves. You may have to manually alter the `frameStart` and `frameEnd` properties of some hitboxes if they were not recorded correctly (see [Limitations](#limitations)).
 
-Scripts should be looked over manually and the moveset should be inspected to make sure things look correct. You may also want to add certain properties such as autocancel windows, or additional notes for moves or specific hitboxes (see [Moveset]() for methods to do so). 
+Scripts should be looked over manually and the moveset object should be inspected to make sure things look correct. You may also want to add certain properties such as autocancel windows, or additional notes for moves or specific hitboxes (see [Moveset]() for methods to do so). 
 
 After completing the moveset, you will probably want to save the moveset using `saveMoveset()`.
 
