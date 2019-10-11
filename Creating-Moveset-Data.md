@@ -1,4 +1,4 @@
-# Creating Moveset data
+# Creating Moveset Data
 
 The goal of this section is to describe the provided scraping tool and the process of scraping a character's moveset.
 
