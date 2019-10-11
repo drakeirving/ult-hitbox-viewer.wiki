@@ -31,7 +31,7 @@ This is the list of subactions and their index in the list. Make a list of all i
 
 The following helper functions are provided to do the work for you:
 
-\# **`createMoveset(scriptMap)`**  
+**`createMoveset(scriptMap)`**  
 
 Adds all scripts from the current character's page (and current Article) that are described in `scriptMap` to a new `Moveset`. Returns the new `Moveset` object.
 
@@ -40,21 +40,25 @@ The `scriptMap` object takes `<select>` element indices as keys, and the intende
 Example:
 ```
 {
-  26: "Neutral Air",
-  27: "Forward Air",
-  29: "Up Air"
+  15: "Jab 1",
+  16: "Jab 2",
+  17: "Dash Attack"
 }
 ```
 
-\# **`addAllScripts(moveset, scriptMap)`**  
+**`addAllScripts(moveset, scriptMap)`**  
+
 Adds all scripts from the current character and article that are described in `scriptMap` to the given `Moveset`. Returns the modified `Moveset` object.
+
 Might be useful for adding subactions from other Articles to a character's moveset.
 
-\# **`addScript(moveset, index, niceName)`**  
-Scrapes the script with the given `<select>` index and adds it to the given `Moveset` with the given `niceName`. Returns the modified `Moveset` object.  
+**`addScript(moveset, index, niceName)`**  
+
+Scrapes the script with the given `<select>` index and adds it to the given `Moveset` with the given `niceName`. Returns the modified `Moveset` object.
+
 You should probably be using `createMoveset()` or `addAllScripts()` instead, particularly noting that `Moveset` objects have its moves ordered in insertion order.
 
-\# **`saveMoveset(moveset, [filename])`**  
+**`saveMoveset(moveset, [filename])`**  
 Brings up a prompt to save the given `Moveset` as a JSON file. The default filename is `moveset.json`.
 
 
@@ -66,9 +70,9 @@ The following code gives an example of creating a new `Moveset` object and scrap
 
 ```js
 let scriptMap = {
-  26: "Neutral Air",
-  27: "Forward Air",
-  29: "Up Air"
+  15: "Jab 1",
+  16: "Jab 2",
+  17: "Dash Attack"
 };
 let moveset = createMoveset(scriptMap);
 ```
