@@ -65,8 +65,8 @@ Here is an example of converting a single move (Back Air) with the select filter
 #### Bash
 
 ```
-ffmpeg -y -i Back\ Air.gif -c:v libx264 -vf "select='1-eq(n\,4)-eq(n\,6)',setpts=N/FRAME_RATE/TB" -crf 17 -preset veryslow -pix_fmt yuv420p Back\ Air.mp4
-ffmpeg -y -i Back\ Air.gif -c:v libx264 -vf "crop=in_w-1:in_h:0:0, select='1-eq(n\,4)-eq(n\,6)',setpts=N/FRAME_RATE/TB" -crf 17 -preset veryslow -pix_fmt yuv420p Back\ Air.mp4
+ffmpeg -y -i "Back Air.gif" -c:v libx264 -vf "select='1-eq(n\,4)-eq(n\,6)',setpts=N/FRAME_RATE/TB" -crf 17 -preset veryslow -pix_fmt yuv420p Back\ Air.mp4
+ffmpeg -y -i "Back Air.gif" -c:v libx264 -vf "crop=in_w-1:in_h:0:0, select='1-eq(n\,4)-eq(n\,6)',setpts=N/FRAME_RATE/TB" -crf 17 -preset veryslow -pix_fmt yuv420p Back\ Air.mp4
 ```
 
 ### FSM > 1
