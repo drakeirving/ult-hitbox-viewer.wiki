@@ -59,8 +59,12 @@ Scrapes the script with the given `<select>` index and adds it to the given `Mov
 You should probably be using `createMoveset()` or `addAllScripts()` instead, particularly noting that `Moveset` objects have its moves ordered in insertion order.
 
 **`saveMoveset(moveset, [filename])`**  
+
 Brings up a prompt to save the given `Moveset` as a JSON file. The default filename is `moveset.json`.
 
+**`parseMoveset(str)`**  
+
+Parses the given string into a `Moveset` object. Expects a JSON string representation such as what is output by `saveMoveset()`.
 
 ### Example
 
